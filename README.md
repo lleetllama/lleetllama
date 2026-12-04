@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bonsai-dark.svg">
+  <img src="assets/bonsai-light.svg" width="600" alt="A bonsai grown from my GitHub activity">
+</picture>
+
 <!--
 **lleetllama/lleetllama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
