@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  An animated Japanese maple grown from my GitHub activity, refreshed every Monday.
-</p>
-
-<p align="center">
   <a href="https://gitbonsai.dev/#add"><strong>Grow your own GitBonsai</strong></a>
 </p>
 
