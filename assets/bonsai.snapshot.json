@@ -4,9 +4,9 @@
   "account_id": 5778757,
   "range": {
     "from": "2013-01-01",
-    "to": "2026-12-03"
+    "to": "2026-12-06"
   },
-  "observed_on": "2026-12-03",
+  "observed_on": "2026-12-06",
   "collected_with": "gitbonsai 0.6.4",
   "language_colors": {
     "Batchfile": "#c1f12e",
@@ -5951,7 +5951,7 @@
       "date": "2026-10-08",
       "total": 44,
       "by_language": {},
-      "private": 44
+      "private": 43
     },
     {
       "date": "2026-10-09",
@@ -6060,13 +6060,13 @@
       "date": "2026-10-27",
       "total": 71,
       "by_language": {},
-      "private": 71
+      "private": 70
     },
     {
       "date": "2026-10-28",
       "total": 44,
       "by_language": {},
-      "private": 44
+      "private": 43
     },
     {
       "date": "2026-10-29",
@@ -6090,13 +6090,13 @@
       "date": "2026-11-01",
       "total": 32,
       "by_language": {},
-      "private": 32
+      "private": 31
     },
     {
       "date": "2026-11-02",
       "total": 42,
       "by_language": {},
-      "private": 42
+      "private": 41
     },
     {
       "date": "2026-11-03",
@@ -6132,7 +6132,7 @@
       "date": "2026-11-08",
       "total": 44,
       "by_language": {},
-      "private": 44
+      "private": 43
     },
     {
       "date": "2026-11-09",
@@ -6174,19 +6174,19 @@
       "date": "2026-11-15",
       "total": 30,
       "by_language": {},
-      "private": 30
+      "private": 29
     },
     {
       "date": "2026-11-16",
       "total": 31,
       "by_language": {},
-      "private": 31
+      "private": 30
     },
     {
       "date": "2026-11-17",
       "total": 32,
       "by_language": {},
-      "private": 32
+      "private": 31
     },
     {
       "date": "2026-11-18",
@@ -6204,7 +6204,7 @@
       "date": "2026-11-20",
       "total": 31,
       "by_language": {},
-      "private": 31
+      "private": 30
     },
     {
       "date": "2026-11-22",
@@ -6241,6 +6241,20 @@
       "total": 4,
       "by_language": {},
       "private": 4
+    },
+    {
+      "date": "2026-12-04",
+      "total": 17,
+      "by_language": {
+        "Python": 2
+      },
+      "private": 15
+    },
+    {
+      "date": "2026-12-06",
+      "total": 1,
+      "by_language": {},
+      "private": 1
     }
   ],
   "truncated_windows": [],
